@@ -7,7 +7,7 @@ It demonstrates full-stack integration including database modeling, backend APIs
 
 ---
 
-## 🚀 Tech Stack
+
 
 **Frontend:** React.js (Vite)
 **Backend:** Node.js + Express.js
@@ -15,16 +15,12 @@ It demonstrates full-stack integration including database modeling, backend APIs
 
 ---
 
-## ✨ Features Implemented
-
-### 📄 Invoice Module
-
 * View invoice details
 * Status badge (DRAFT / PAID)
 * Issue date and due date display
 * Clean responsive layout
 
-### 💰 Payment System
+ Payment System
 
 * Add payment from UI
 * Prevent overpayment
@@ -35,7 +31,7 @@ It demonstrates full-stack integration including database modeling, backend APIs
   * status → **PAID** when fully paid
 * Payments list with date
 
-### 🧠 Business Rules Enforced
+ Business Rules Enforced
 
 * Line total = quantity × unit price
 * Total = sum of line totals
@@ -43,7 +39,7 @@ It demonstrates full-stack integration including database modeling, backend APIs
 * Overpayment blocked at API level
 * Status auto-switches to PAID
 
-### 🗄️ Backend APIs
+ Backend APIs
 
 * Get Invoice Details
 * Add Payment
@@ -52,7 +48,7 @@ It demonstrates full-stack integration including database modeling, backend APIs
 
 ---
 
-## 📁 Project Structure
+ Project Structure
 
 ```
 invoice-assignment/
@@ -71,27 +67,27 @@ invoice-assignment/
 
 ---
 
-## ⚙️ Backend Setup
+ Backend Setup
 
-### 1️⃣ Navigate to backend
+ 1️⃣ Navigate to backend
 
 ```bash
 cd backend
 ```
 
-### 2️⃣ Install dependencies
+ 2️⃣ Install dependencies
 
 ```bash
 npm install
 ```
 
-### 3️⃣ Run server
+3️⃣ Run server
 
 ```bash
 npm run dev
 ```
 
-✅ Backend runs on:
+ Backend runs on:
 
 ```
 http://localhost:5000
@@ -99,27 +95,27 @@ http://localhost:5000
 
 ---
 
-## 💻 Frontend Setup
+ Frontend Setup
 
-### 1️⃣ Navigate to frontend
+1️⃣ Navigate to frontend
 
 ```bash
 cd frontend
 ```
 
-### 2️⃣ Install dependencies
+ 2️⃣ Install dependencies
 
 ```bash
 npm install
 ```
 
-### 3️⃣ Start React app
+3️⃣ Start React app
 
 ```bash
 npm run dev
 ```
 
-✅ Frontend runs on:
+Frontend runs on:
 
 ```
 http://localhost:5173
@@ -129,7 +125,7 @@ http://localhost:5173
 
 ---
 
-## 🔗 Main Route
+ Main Route
 
 ```
 /invoices/:id
@@ -143,7 +139,7 @@ http://localhost:5173/invoices/<invoice_id>
 
 ---
 
-## 🧪 Sample Test Flow
+Sample Test Flow
 
 1. Open invoice page
 2. View totals and payments
@@ -157,7 +153,7 @@ http://localhost:5173/invoices/<invoice_id>
 
 ---
 
-## 🔒 Validation Rules
+# Validation Rules
 
 * ❌ amount ≤ 0 → rejected
 * ❌ amount > balanceDue → rejected
@@ -166,7 +162,7 @@ http://localhost:5173/invoices/<invoice_id>
 
 ---
 
-## 🚫 Not Implemented (Optional Enhancements)
+## Not Implemented (Optional Enhancements)
 
 The following were optional and can be added later:
 
@@ -177,14 +173,12 @@ The following were optional and can be added later:
 * Advanced animations
 
 ---
-
-## 👨‍💻 Author
-
-**Nikhil**
+# Created by:
+Penta Karthik | +91 8247062326
 
 ---
 
-## 🙏 Notes
+Notes
 
 * Built strictly using the requested MERN stack
 * Focused on clean architecture and business rule enforcement

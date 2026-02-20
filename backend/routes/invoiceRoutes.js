@@ -6,9 +6,6 @@ const InvoiceLine = require("../models/InvoiceLine");
 const Payment = require("../models/Payment");
 console.log("Payment model:", Payment);
 
-// ========================================
-// 1. GET Invoice Details
-// ========================================
 router.get("/:id", async (req, res) => {
   try {
     const invoice = await Invoice.findById(req.params.id);
@@ -32,9 +29,6 @@ router.get("/:id", async (req, res) => {
   }
 });
 
-// ========================================
-// 2. ADD Payment
-// ========================================
 router.post("/:id/payments", async (req, res) => {
   try {
     const { amount } = req.body;
@@ -53,14 +47,14 @@ router.post("/:id/payments", async (req, res) => {
       return res.status(400).json({ message: "Overpayment not allowed" });
     }
 
-    // create payment
+
     await Payment.create({
       invoiceId: invoice._id,
       amount,
       paymentDate: new Date()
     });
 
-    // update invoice
+
     invoice.amountPaid += amount;
     invoice.balanceDue = invoice.total - invoice.amountPaid;
 
@@ -77,9 +71,7 @@ router.post("/:id/payments", async (req, res) => {
   }
 });
 
-// ========================================
-// 3. ARCHIVE Invoice
-// ========================================
+
 router.post("/archive/:id", async (req, res) => {
   try {
     await Invoice.findByIdAndUpdate(req.params.id, { isArchived: true });
@@ -89,9 +81,7 @@ router.post("/archive/:id", async (req, res) => {
   }
 });
 
-// ========================================
-// 4. RESTORE Invoice
-// ========================================
+
 router.post("/restore/:id", async (req, res) => {
   try {
     await Invoice.findByIdAndUpdate(req.params.id, { isArchived: false });
